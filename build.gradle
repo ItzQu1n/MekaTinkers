@@ -1,0 +1,79 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0,6.0.37]'
+}
+
+group = mod_group
+version = mod_version
+base {
+    archivesName = 'MekaTinkers'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'info'
+            mods {
+                mekatinkers {
+                    source sourceSets.main
+                }
+            }
+        }
+        client {}
+        server {
+            args '--nogui'
+        }
+    }
+}
+
+repositories {
+    maven {
+        name = 'SlimeKnights'
+        url = 'https://dvs1.progwml6.com/files/maven'
+    }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = 'Modrinth'
+                url = 'https://api.modrinth.com/maven'
+            }
+        }
+        filter {
+            includeGroup 'maven.modrinth'
+        }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+
+    // Development runtime dependencies. They are NOT bundled inside the finished mod.
+    runtimeOnly fg.deobf('slimeknights.mantle:Mantle:1.20.1-1.11.104')
+    runtimeOnly fg.deobf('maven.modrinth:rxIIYO6c:kJ9LD194') // Tinkers' Construct 3.11.2.166
+    runtimeOnly fg.deobf('maven.modrinth:Ce6I4WUE:uxe1WQp4') // Mekanism 10.4.16.80
+}
+
+sourceSets.main.resources.srcDir 'src/generated/resources'
+
+jar {
+    manifest {
+        attributes([
+            'Specification-Title'     : 'MekaTinkers',
+            'Specification-Vendor'    : 'MekaTinkers',
+            'Specification-Version'   : '1',
+            'Implementation-Title'    : project.name,
+            'Implementation-Version'  : project.version,
+            'Implementation-Vendor'   : 'MekaTinkers'
+        ])
+    }
+}
+
+jar.finalizedBy('reobfJar')

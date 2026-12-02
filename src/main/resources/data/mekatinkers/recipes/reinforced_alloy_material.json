@@ -1,0 +1,5 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": { "item": "mekanism:alloy_reinforced" },
+  "material": "mekatinkers:reinforced_alloy"
+}

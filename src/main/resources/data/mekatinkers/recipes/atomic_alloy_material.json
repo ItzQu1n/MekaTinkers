@@ -1,0 +1,5 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": { "item": "mekanism:alloy_atomic" },
+  "material": "mekatinkers:atomic_alloy"
+}

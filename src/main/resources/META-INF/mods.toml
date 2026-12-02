@@ -1,0 +1,50 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://example.invalid/mekatinkers/issues"
+
+[[mods]]
+modId="mekatinkers"
+version="0.1.0"
+displayName="MekaTinkers"
+authors="MekaTinkers contributors"
+description='''
+A weapon-focused Mekanism compatibility addon for Tinkers' Construct.
+Adds Mekanism alloys as customizable Tinkers' materials. Powered combat upgrades
+are planned for a future version.
+'''
+
+[[dependencies.mekatinkers]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mekatinkers]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mekatinkers]]
+modId="mekanism"
+mandatory=true
+versionRange="[10.4.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.mekatinkers]]
+modId="mantle"
+mandatory=true
+versionRange="[1.11.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.mekatinkers]]
+modId="tconstruct"
+mandatory=true
+versionRange="[3.11.0,)"
+ordering="AFTER"
+side="BOTH"

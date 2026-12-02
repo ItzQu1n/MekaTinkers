@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "tconstruct:head": {
+      "durability": 700,
+      "melee_attack": 4.0,
+      "mining_speed": 6.5,
+      "mining_tier": "minecraft:diamond"
+    },
+    "tconstruct:handle": {
+      "durability": 0.15,
+      "mining_speed": 0.03,
+      "melee_damage": 0.06,
+      "melee_speed": -0.04
+    },
+    "tconstruct:binding": {},
+    "tconstruct:limb": {
+      "durability": 680,
+      "draw_speed": 1.02,
+      "velocity": 1.05,
+      "accuracy": 0.03
+    },
+    "tconstruct:grip": {
+      "durability": 0.08,
+      "accuracy": 0.03,
+      "melee_damage": 0.03
+    },
+    "tconstruct:bowstring": {}
+  }
+}

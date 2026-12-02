@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "tconstruct:handle": {
+      "durability": 0.08,
+      "mining_speed": 0.02,
+      "melee_damage": -0.04,
+      "melee_speed": 0.08
+    },
+    "tconstruct:binding": {},
+    "tconstruct:grip": {
+      "durability": 0.04,
+      "accuracy": 0.08,
+      "melee_damage": -0.02
+    },
+    "tconstruct:bowstring": {}
+  }
+}

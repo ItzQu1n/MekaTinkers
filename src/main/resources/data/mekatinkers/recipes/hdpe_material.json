@@ -1,0 +1,5 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": { "item": "mekanism:hdpe_sheet" },
+  "material": "mekatinkers:hdpe"
+}
